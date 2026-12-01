@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Baha Eddine Farjaoui — Full-Stack-Entwickler & Informatikstudent</title>
+<meta name="description" content="Absolvent des Computer Engineering (Financial Engineering) an der ESPRIT, jetzt Informatikstudium an der Philipps-Universität Marburg. Full-Stack-Entwickler für Spring-Boot-/Angular-Plattformen und KI-gestützte Handelssimulationen.">
+<link rel="canonical" href="https://bahe99.github.io/de.html">
+<link rel="alternate" hreflang="en" href="https://bahe99.github.io/">
+<link rel="alternate" hreflang="de" href="https://bahe99.github.io/de.html">
+<link rel="alternate" hreflang="x-default" href="https://bahe99.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Baha Eddine Farjaoui — Full-Stack-Entwickler">
+<meta property="og:description" content="Ich entwickle Full-Stack-Plattformen und KI-gestützte Handelssimulationen.">
+<meta property="og:url" content="https://bahe99.github.io/de.html">
+<meta property="og:image" content="https://bahe99.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Baha Eddine Farjaoui",
+  "jobTitle": "Full-Stack-Entwickler",
+  "description": "Absolvent des Computer Engineering mit Schwerpunkt Financial Engineering. Full-Stack-Entwickler mit Angular, Spring Boot und Python.",
+  "url": "https://bahe99.github.io/de.html",
+  "email": "Ferjaoui.baha@esprit.tn",
+  "image": "https://bahe99.github.io/photo.jpg",
+  "address": { "@type": "PostalAddress", "addressLocality": "Marburg", "addressCountry": "DE" },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "ESPRIT, Tunis" },
+    { "@type": "CollegeOrUniversity", "name": "Philipps-Universität Marburg" }
+  ],
+  "sameAs": [
+    "https://github.com/bahe99",
+    "https://www.linkedin.com/in/baha-eddine-farjaoui-567485312/"
+  ],
+  "knowsAbout": ["Java", "Spring Boot", "Angular", "Python", "PostgreSQL", "Financial Engineering", "KI-Agenten", "Portfoliooptimierung"]
+}
+</script>
+
+<script>
+  (function () {
+    var t = localStorage.getItem('theme');
+    if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.dataset.theme = t;
+    document.documentElement.classList.add('js');
+  })();
+</script>
+
+<style>
+  :root {
+    --bg: #ffffff;
+    --bg-soft: #f6f7f9;
+    --text: #111318;
+    --muted: #5b6472;
+    --line: #e3e6ec;
+    --accent: #2563eb;
+    --accent-soft: #e8efff;
+    --radius: 14px;
+    --max: 1080px;
+    color-scheme: light;
+  }
+  [data-theme="dark"] {
+    --bg: #0b0d12;
+    --bg-soft: #12151c;
+    --text: #eef1f6;
+    --muted: #9aa4b2;
+    --line: #232833;
+    --accent: #7aa2ff;
+    --accent-soft: #16203a;
+    color-scheme: dark;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+
+  .wrap { max-width: var(--max); margin-inline: auto; padding-inline: 20px; }
+
+  .skip {
+    position: absolute; left: -9999px; top: 0; z-index: 100;
+    background: var(--accent); color: #fff; padding: 10px 16px; border-radius: 0 0 8px 0;
+  }
+  .skip:focus { left: 0; }
+
+  .site-header {
+    position: sticky; top: 0; z-index: 50;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+  }
+  @supports (backdrop-filter: blur(1px)) {
+    .site-header {
+      background: color-mix(in srgb, var(--bg) 82%, transparent);
+      backdrop-filter: blur(12px);
+    }
+  }
+  .nav { display: flex; align-items: center; gap: 16px; height: 62px; }
+  .brand { font-weight: 700; letter-spacing: -0.01em; color: var(--text); }
+  .brand:hover { text-decoration: none; }
+  .nav-links { display: flex; gap: 20px; margin-left: auto; }
+  .nav-links a { color: var(--muted); font-size: 0.9rem; font-weight: 500; }
+  .nav-links a:hover { color: var(--text); text-decoration: none; }
+  @media (max-width: 860px) { .nav-links { display: none; } }
+
+  .lang-switch {
+    display: inline-flex; align-items: center; gap: 6px;
+    height: 38px; padding: 0 11px;
+    border: 1px solid var(--line); border-radius: 10px;
+    font-size: 0.82rem; font-weight: 600; color: var(--muted);
+    margin-left: auto;
+  }
+  .lang-switch a { color: var(--muted); }
+  .lang-switch a:hover { color: var(--text); text-decoration: none; }
+  .lang-switch .current { color: var(--text); }
+  .lang-switch .sep { color: var(--line); }
+  @media (min-width: 861px) { .lang-switch { margin-left: 0; } }
+
+  .theme-toggle {
+    display: inline-grid; place-items: center;
+    width: 38px; height: 38px; border-radius: 10px; cursor: pointer;
+    background: transparent; border: 1px solid var(--line); color: var(--text);
+  }
+  .theme-toggle:hover { background: var(--bg-soft); }
+
+  .hero {
+    display: grid; gap: 44px; align-items: start;
+    grid-template-columns: 1.45fr 0.9fr;
+    padding: 76px 0 60px;
+  }
+  @media (max-width: 880px) {
+    .hero { grid-template-columns: 1fr; padding: 48px 0 40px; gap: 32px; }
+  }
+
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 0.78rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase;
+    color: var(--accent); background: var(--accent-soft);
+    padding: 6px 12px; border-radius: 999px; margin: 0 0 20px;
+  }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: #22c55e; }
+
+  h1 {
+    margin: 0 0 18px;
+    font-size: clamp(1.9rem, 4.8vw, 3.1rem);
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+    font-weight: 800;
+  }
+  h1 .accent { color: var(--accent); }
+
+  .lede { margin: 0 0 28px; font-size: 1.08rem; color: var(--muted); max-width: 58ch; }
+  .lede strong { color: var(--text); font-weight: 600; }
+
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 11px 18px; border-radius: 10px; font-size: 0.94rem; font-weight: 600;
+    border: 1px solid transparent; cursor: pointer; font-family: inherit;
+    transition: background-color .15s ease, filter .15s ease, border-color .15s ease;
+  }
+  .btn:hover { text-decoration: none; }
+  .btn-primary { background: var(--accent); color: #fff; }
+  .btn-primary:hover { filter: brightness(1.08); }
+  .btn-ghost { border-color: var(--line); color: var(--text); background: transparent; }
+  .btn-ghost:hover { background: var(--bg-soft); }
+
+  .card {
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 22px;
+  }
+  .facts { display: grid; gap: 14px; }
+  .facts h2 { font-size: 0.78rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); margin: 0; }
+  .facts dl { margin: 0; display: grid; gap: 12px; }
+  .facts dt { font-size: 0.78rem; color: var(--muted); }
+  .facts dd { margin: 0; font-weight: 600; font-size: 0.93rem; }
+
+  .avatar {
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--line);
+    background: var(--bg);
+  }
+
+  section { padding: 60px 0; border-top: 1px solid var(--line); }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 30px; }
+  h2 { margin: 0; font-size: 1.5rem; letter-spacing: -0.015em; }
+  .section-head p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+
+  .metrics { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  @media (max-width: 780px) { .metrics { grid-template-columns: repeat(2, 1fr); } }
+  .metrics li { padding: 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-soft); }
+  .num { display: block; font-size: 1.85rem; font-weight: 800; letter-spacing: -0.03em; color: var(--accent); line-height: 1.2; }
+  .label { display: block; font-size: 0.84rem; color: var(--muted); margin-top: 4px; }
+
+  .projects { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+  .project { display: flex; flex-direction: column; }
+  .project-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .project h3 { margin: 0; font-size: 1.06rem; letter-spacing: -0.01em; }
+  .badge { font-size: 0.74rem; font-weight: 600; color: var(--muted); background: var(--bg); border: 1px solid var(--line); padding: 3px 9px; border-radius: 999px; white-space: nowrap; }
+  .project .lede { font-size: 0.93rem; margin: 10px 0 0; }
+
+  .results { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 7px; font-size: 0.91rem; }
+  .results li { padding-left: 18px; position: relative; color: var(--muted); }
+  .results li::before { content: "▸"; position: absolute; left: 0; color: var(--accent); }
+  .results strong { color: var(--text); font-weight: 700; }
+
+  .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 7px; margin: 18px 0 0; padding: 0; }
+  .tags li { font-size: 0.76rem; font-weight: 600; color: var(--muted); background: var(--bg); border: 1px solid var(--line); padding: 3px 9px; border-radius: 6px; }
+
+  .links { display: flex; gap: 18px; margin-top: auto; padding-top: 18px; font-size: 0.9rem; font-weight: 600; }
+  .links .muted { color: var(--muted); font-weight: 500; }
+
+  .also { margin-top: 24px; font-size: 0.9rem; color: var(--muted); }
+  .also strong { color: var(--text); }
+
+  .timeline { list-style: none; margin: 0; padding: 0; display: grid; gap: 30px; }
+  .timeline > li { display: grid; grid-template-columns: 175px 1fr; gap: 22px; }
+  @media (max-width: 700px) { .timeline > li { grid-template-columns: 1fr; gap: 6px; } }
+  .when { color: var(--muted); font-size: 0.84rem; font-variant-numeric: tabular-nums; padding-top: 3px; }
+  .timeline h3 { margin: 0 0 6px; font-size: 1rem; }
+  .timeline h3 .muted { color: var(--muted); font-weight: 500; }
+  .timeline p { margin: 0; color: var(--muted); font-size: 0.93rem; }
+
+  .certs { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; font-size: 0.92rem; }
+  .certs li { padding-left: 20px; position: relative; color: var(--muted); }
+  .certs li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+
+  .skill-groups { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+  .skill-groups h3 { margin: 0 0 10px; font-size: 0.78rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
+
+  .contact { text-align: center; }
+  .contact h2 { font-size: clamp(1.5rem, 3.5vw, 2rem); margin-bottom: 12px; }
+  .contact p { color: var(--muted); max-width: 52ch; margin: 0 auto 26px; }
+  .contact .cta-row { justify-content: center; }
+
+  .site-footer { border-top: 1px solid var(--line); padding: 26px 0; }
+  .site-footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 0.84rem; color: var(--muted); }
+
+  .js .reveal { opacity: 0; transform: translateY(14px); transition: opacity .5s ease, transform .5s ease; }
+  .js .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .js .reveal { opacity: 1; transform: none; transition: none; }
+  }
+
+  @media print {
+    .site-header, .skip, .theme-toggle, .cta-row, .lang-switch { display: none !important; }
+    body { background: #fff; color: #000; }
+    section { border: 0; padding: 14px 0; page-break-inside: avoid; }
+    .card, .metrics li { background: #fff; border-color: #ccc; }
+  }
+</style>
+</head>
+
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#top">Baha Eddine Farjaoui</a>
+    <nav class="nav-links" aria-label="Hauptnavigation">
+      <a href="#work">Projekte</a>
+      <a href="#experience">Erfahrung</a>
+      <a href="#education">Ausbildung</a>
+      <a href="#skills">Kenntnisse</a>
+      <a href="#contact">Kontakt</a>
+    </nav>
+    <div class="lang-switch" aria-label="Sprache">
+      <a href="index.html" hreflang="en" lang="en">EN</a>
+      <span class="sep" aria-hidden="true">|</span>
+      <span class="current" aria-current="true">DE</span>
+    </div>
+    <button class="theme-toggle" type="button" id="themeToggle" aria-label="Dunkelmodus umschalten">
+      <span aria-hidden="true" id="themeIcon">◐</span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HERO ================= -->
+  <div class="wrap" id="top">
+    <div class="hero">
+      <div>
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Offen für Werkstudenten- &amp; Praktikumsstellen</p>
+
+        <h1>Ich entwickle Full-Stack-Plattformen und <span class="accent">KI-gestützte Handelssimulationen.</span></h1>
+
+        <p class="lede">
+          Absolvent des <strong>Computer Engineering</strong> mit Schwerpunkt Financial Engineering an der
+          ESPRIT, jetzt Informatikstudium an der <strong>Philipps-Universität Marburg</strong>.
+          Ich habe Produktionsplattformen für eine Staatsbank und ein staatliches IT-Zentrum entwickelt
+          und baue einen agentenbasierten Handelsraum-Simulator mit erklärbarer KI.
+        </p>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="resume.pdf" download>Lebenslauf (PDF)</a>
+          <a class="btn btn-ghost" href="mailto:Ferjaoui.baha@esprit.tn">E-Mail schreiben</a>
+          <a class="btn btn-ghost" href="https://github.com/bahe99" rel="noopener">GitHub</a>
+        </div>
+      </div>
+
+      <aside class="card facts" aria-label="Auf einen Blick">
+        <img class="avatar" src="photo.jpg" alt="Porträt von Baha Eddine Farjaoui" width="84" height="84">
+        <h2>Auf einen Blick</h2>
+        <dl>
+          <div>
+            <dt>Rolle</dt>
+            <dd>Full-Stack-Entwickler · Informatikstudent</dd>
+          </div>
+          <div>
+            <dt>Schwerpunkt</dt>
+            <dd>Financial Engineering · KI-Agenten · Spring Boot / Angular</dd>
+          </div>
+          <div>
+            <dt>Tech-Stack</dt>
+            <dd>Java · Spring Boot · Angular · Python · PostgreSQL</dd>
+          </div>
+          <div>
+            <dt>Standort</dt>
+            <dd>Marburg, Deutschland</dd>
+          </div>
+          <div>
+            <dt>Sprachen</dt>
+            <dd>Englisch B2 · Französisch B2 · Deutsch A2</dd>
+          </div>
+        </dl>
+      </aside>
+    </div>
+  </div>
+
+  <!-- ================= IN ZAHLEN ================= -->
+  <section aria-labelledby="impact-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="impact-title">In Zahlen</h2>
+        <p>Zählbar, überprüfbar und im Lebenslauf belegt.</p>
+      </div>
+      <ul class="metrics reveal">
+        <li><span class="num">5</span><span class="label">Full-Stack-Plattformen von Grund auf entwickelt</span></li>
+        <li><span class="num">2</span><span class="label">Praktika — Bankwesen &amp; öffentliche Verwaltung</span></li>
+        <li><span class="num">5</span><span class="label">Zertifizierungen — NVIDIA, AWS, Hedera ×3</span></li>
+        <li><span class="num">3</span><span class="label">Arbeitssprachen — EN, FR, DE</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= PROJEKTE ================= -->
+  <section id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="work-title">Ausgewählte Projekte</h2>
+        <p>Was ich gebaut habe, warum, und womit.</p>
+      </div>
+
+      <div class="projects">
+
+        <article class="card project reveal">
+          <div class="project-head">
+            <h3>Handelsraum-Simulator mit KI-Agenten</h3>
+            <span class="badge">2026 · Hochschule</span>
+          </div>
+          <p class="lede">
+            Ein Handelsraum-Simulator, mit dem sich virtuelle Portfolios gegen simulierte
+            Orderausführung, marktnahe Daten und Strategie-Backtests testen lassen — mit einem
+            KI-Agenten, der jede seiner Entscheidungen erklärt.
+          </p>
+          <ul class="results">
+            <li>Virtuelle Portfolios, simulierte Orderausführung, Marktdaten-Feeds und Strategie-Backtesting konzipiert</li>
+            <li>KI-Handelsagent für Trendprognose, Anomalieerkennung und News-Sentiment spezifiziert — mit <strong>erklärbarer</strong> Entscheidungsunterstützung</li>
+            <li>Szenariobasierte Bank-Stresstests und Risikokontrollen auf Basis finanzmathematischer Modelle entwickelt</li>
+          </ul>
+          <ul class="tags">
+            <li>Python</li><li>KI-Agenten</li><li>LLM-APIs</li><li>Backtesting</li><li>Risikomanagement</li>
+          </ul>
+          <div class="links">
+            <span class="muted">Code auf Anfrage</span>
+          </div>
+        </article>
+
+        <article class="card project reveal">
+          <div class="project-head">
+            <h3>MicroSure — Inklusive Fintech-Plattform</h3>
+            <span class="badge">2025–2026 · Gründer</span>
+          </div>
+          <p class="lede">
+            Eine Fintech-Plattform für unterversorgte ländliche Regionen: gemeinschaftliche
+            Spargruppen, Solidarkredite, eine digitale Geldbörse und wetterbedingte Versicherungen —
+            gestützt auf Prognosen und Betrugserkennung.
+          </p>
+          <ul class="results">
+            <li>Produkt und Social-Credit-Scoring-Modell von Grund auf konzipiert</li>
+            <li><strong>30-Tage-Liquiditätsprognosen</strong> mit XGBoost entwickelt</li>
+            <li>KI-gestützte Betrugserkennung und wetterabhängige Versicherungsauszahlungen integriert</li>
+          </ul>
+          <ul class="tags">
+            <li>Angular</li><li>Spring Boot</li><li>FastAPI</li><li>XGBoost</li><li>Groq</li>
+          </ul>
+          <div class="links">
+            <span class="muted">Code auf Anfrage</span>
+          </div>
+        </article>
+
+        <article class="card project reveal">
+          <div class="project-head">
+            <h3>Portfoliodiversifikation an der Tunesischen Börse</h3>
+            <span class="badge">2026 · Teamprojekt</span>
+          </div>
+          <p class="lede">
+            Eine Unsupervised-Learning-Studie mit einer praktischen Frage: Übertreffen
+            clusterbasierte Portfolios an der BVMT tatsächlich gleichgewichtete und
+            Markowitz-Benchmarks?
+          </p>
+          <ul class="results">
+            <li>Tägliche Kurs-, Umsatz- und Tunindex-Daten für die Risiko-/Renditeanalyse aufbereitet — inklusive Liquiditätsfilter und Korrekturen für Kapitalmaßnahmen</li>
+            <li>Markowitz-Optimierung, k-means-/PCA-Clustering und Isolation Forest angewendet</li>
+            <li>Clusterbasierte Portfolios gegen gleichgewichtete und Markowitz-Benchmarks verglichen</li>
+          </ul>
+          <ul class="tags">
+            <li>Python</li><li>scikit-learn</li><li>Markowitz</li><li>PCA</li><li>Isolation Forest</li>
+          </ul>
+          <div class="links">
+            <span class="muted">Code auf Anfrage</span>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="also">
+        <strong>Außerdem entwickelt:</strong> eine Plattform für Sportveranstaltungsmanagement
+        (Spring Boot, JPA, MySQL, JavaScript, PHP) sowie ein Vertrags- und
+        Lieferantenverwaltungssystem, das beim Nationalen Informatikzentrum mit Docker
+        bereitgestellt wurde.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= BERUFSERFAHRUNG ================= -->
+  <section id="experience" aria-labelledby="exp-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="exp-title">Berufserfahrung</h2>
+        <p><a href="resume.pdf" download>Vollständiger Lebenslauf (PDF) →</a></p>
+      </div>
+
+      <ol class="timeline">
+        <li class="reveal">
+          <div class="when">Sommer 2026</div>
+          <div>
+            <h3>Praktikant, Full-Stack-Entwicklung · <span class="muted">Nationale Landwirtschaftsbank (BNA), Tunis</span></h3>
+            <p>
+              Entwickelte eine Plattform zur Digitalisierung von Praktikumsbewerbungen, Genehmigungen
+              und Zuweisungen — als Ersatz für E-Mail-Ketten und Tabellenkalkulationen in der
+              Hauptverwaltung.
+            </p>
+            <ul class="results">
+              <li>Mehrschichtige Architektur mit <strong>Angular / Spring Boot / PostgreSQL</strong></li>
+              <li>JWT-Sicherheit, Zuweisungs-Workflows, Benachrichtigungen und Audit-Trails implementiert</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="reveal">
+          <div class="when">Aug. – Sep. 2025</div>
+          <div>
+            <h3>Praktikant, Full-Stack-Entwicklung · <span class="muted">Nationales Informatikzentrum (CNI), Tunis</span></h3>
+            <p>
+              Entwickelte eine Anwendung zur Verwaltung von Verträgen, Lieferanten, Beträgen und
+              Fristen für ein staatliches IT-Zentrum.
+            </p>
+            <ul class="results">
+              <li>Analyse-Dashboards, PDF-Berichtsgenerierung und Fristenwarnungen ergänzt</li>
+              <li>JWT-basierte rollenabhängige Zugriffskontrolle und <strong>Docker</strong>-Deployment implementiert</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ================= AUSBILDUNG ================= -->
+  <section id="education" aria-labelledby="edu-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="edu-title">Ausbildung &amp; Zertifikate</h2>
+      </div>
+
+      <ol class="timeline">
+        <li class="reveal">
+          <div class="when">2023 – 2026</div>
+          <div>
+            <h3>Computer Engineering, Schwerpunkt Financial Engineering · <span class="muted">ESPRIT, Tunis</span></h3>
+            <p>Abschlussjahr, integrierter Vorbereitungszyklus.</p>
+          </div>
+        </li>
+
+        <li class="reveal">
+          <div class="when">2026 / 27</div>
+          <div>
+            <h3>Austauschsemester, Informatik · <span class="muted">Philipps-Universität Marburg</span></h3>
+            <p>Fachbereich Mathematik und Informatik. Als Freemover für das Wintersemester 2026/27 zugelassen.</p>
+          </div>
+        </li>
+
+        <li class="reveal">
+          <div class="when">Ab Nov. 2026</div>
+          <div>
+            <h3>B.Sc. Informatik · <span class="muted">Philipps-Universität Marburg</span></h3>
+            <p>Sechssemestriges Vollzeitstudium. Schwerpunkte: KI, Software Engineering, Data Science, IT-Sicherheit, angewandte Mathematik.</p>
+          </div>
+        </li>
+      </ol>
+
+      <ul class="certs reveal" style="margin-top: 34px;">
+        <li>NVIDIA — Applications of AI for Anomaly Detection</li>
+        <li>AWS Academy — Cloud Foundations</li>
+        <li>Hedera Certified Developer Associate (HCDA) — The Hashgraph Association</li>
+        <li>Hedera Certified Foundation (HCF) — The Hashgraph Association</li>
+        <li>Hedera Business Foundation (HBF) — The Hashgraph Association</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= KENNTNISSE ================= -->
+  <section id="skills" aria-labelledby="skills-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="skills-title">Kenntnisse</h2>
+        <p>Gruppiert nach dem, wofür ich sie tatsächlich einsetze.</p>
+      </div>
+
+      <div class="skill-groups reveal">
+        <div>
+          <h3>Programmiersprachen</h3>
+          <ul class="tags">
+            <li>Java</li><li>Python</li><li>JavaScript / TypeScript</li><li>C / C++</li><li>C#</li><li>PHP</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Full-Stack</h3>
+          <ul class="tags">
+            <li>Angular</li><li>Spring Boot</li><li>FastAPI</li><li>REST-APIs</li><li>PostgreSQL</li><li>MySQL</li>
+          </ul>
+        </div>
+        <div>
+          <h3>KI &amp; Machine Learning</h3>
+          <ul class="tags">
+            <li>KI-Agenten</li><li>LLM-APIs</li><li>XGBoost</li><li>Anomalieerkennung</li><li>NLP</li><li>Prognosemodelle</li><li>Erklärbare KI</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Märkte &amp; Finanzen</h3>
+          <ul class="tags">
+            <li>Handelssimulation</li><li>Portfoliooptimierung</li><li>Risikomanagement</li><li>Stresstests</li><li>Backtesting</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Tools &amp; Plattformen</h3>
+          <ul class="tags">
+            <li>Docker</li><li>AWS</li><li>Hedera</li><li>Linux</li><li>Git</li><li>JWT</li><li>UML</li><li>Agile / Scrum</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KONTAKT ================= -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact">
+      <h2 id="contact-title">Sprechen wir</h2>
+      <p>
+        Ich suche eine Werkstudenten- oder Praktikumsstelle in der Full-Stack-Entwicklung oder im
+        Bereich Financial Engineering — in Deutschland oder remote. Ich antworte auf jede Nachricht
+        innerhalb eines Werktags.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="mailto:Ferjaoui.baha@esprit.tn">Ferjaoui.baha@esprit.tn</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/baha-eddine-farjaoui-567485312/" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/bahe99" rel="noopener">GitHub</a>
+        <a class="btn btn-ghost" href="resume.pdf" download>Lebenslauf (PDF)</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Baha Eddine Farjaoui</span>
+    <span>Marburg, Deutschland</span>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var btn = document.getElementById('themeToggle');
+    var icon = document.getElementById('themeIcon');
+
+    function sync() {
+      var dark = root.dataset.theme === 'dark';
+      icon.textContent = dark ? '☀' : '☾';
+      btn.setAttribute('aria-label', dark ? 'Dunkelmodus deaktivieren' : 'Dunkelmodus aktivieren');
+    }
+    sync();
+
+    btn.addEventListener('click', function () {
+      root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      localStorage.setItem('theme', root.dataset.theme);
+      sync();
+    });
+  })();
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  (function () {
+    var items = document.querySelectorAll('.reveal');
+    var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (reduce || !('IntersectionObserver' in window)) {
+      items.forEach(function (el) { el.classList.add('in'); });
+      return;
+    }
+
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -10% 0px', threshold: 0.1 });
+
+    items.forEach(function (el) { io.observe(el); });
+  })();
+</script>
+</body>
+</html>
